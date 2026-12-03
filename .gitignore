@@ -1,0 +1,6 @@
+# Binary hasil build (jangan di-upload, build ulang dari source)
+/dbf2csv
+*.exe
+
+# Hasil konversi contoh — berisi data master perusahaan, simpan lokal saja
+MST2611F00E_hasil.csv
